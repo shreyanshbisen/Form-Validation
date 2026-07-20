@@ -1,0 +1,90 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: #ccc;
+}
+.box1{
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.apply_box{
+    max-width: 600px;
+    padding: 20px;
+    background-color: white;
+    margin: 0 auto;
+    margin-top:  50px;
+    box-shadow: 4px 3px 5px rgba(1, 1, 1, 0.1);
+    border-radius: 10px;
+
+}
+.small{
+     font-size: 20px;
+    
+}
+
+.box2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+  .controlbox{
+    display: flex;
+    flex-direction:column ;
+  }
+
+  label{
+    font-size: 15px;
+    margin-bottom: 5px ;
+  }
+  input,select,textarea{
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+  }
+  input,select,textarea:focus{
+    outline-color: red;
+  }
+
+  .button{
+    display: flex;
+    justify-content: flex-end;
+    color: rgb(211, 89, 89);
+  }
+
+#job_role option{
+    background-color: rgb(222, 206, 206);
+    color: white;
+}
+button{
+    background-color: rgb(221, 76, 76);
+    border: transparent solid 2px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    transition: 0.3s ease-in;
+    color: white;
+}
+button:hover{
+    background-color: #ccc;
+    border: 2px solid red;
+    color: black;
+}
+.textarea_control {
+  grid-column: 1 / span 2;
+}
+.textarea_control textarea {
+  width: 100%;
+}
+
+@media (max-width: 460px) {
+  .textarea_control {
+    grid-column: 1 / span 1;
+  }
+}
